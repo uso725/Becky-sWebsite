@@ -1,0 +1,137 @@
+body {
+    background: #ffffff;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.navbar-brand {
+    color: #245c49;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: #245c49;
+}
+
+.page-content {
+    max-width: 760px;
+    min-height: 75vh;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
+}
+
+h1,
+h2,
+h3 {
+    color: #245c49;
+    font-family: Arial, sans-serif;
+    margin-top: 1.5rem;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+.page-content img {
+    display: block;
+    margin: 0.5rem 0 1rem;
+    max-height: 520px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.btn-success {
+    background-color: #245c49;
+    border-color: #245c49;
+}
+
+.btn-success:hover {
+    background-color: #194435;
+    border-color: #194435;
+}
+
+footer {
+    color: #555555;
+    font-size: 0.9rem;
+}
+
+.simple-plan-content {
+    max-width: 760px;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
+}
+
+.simple-plan-header {
+    border-bottom: 1px solid #dddddd;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+}
+
+.simple-plan-header h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.simple-plan-header p,
+.simple-plan-section p {
+    margin-bottom: 0.5rem;
+}
+
+.simple-plan-section {
+    border-bottom: 1px solid #dddddd;
+    padding: 1rem 0;
+}
+
+.simple-plan-section h2 {
+    font-size: 1.35rem;
+    margin: 0 0 0.5rem;
+}
+
+.simple-readability {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.simple-demo {
+    border: 1px solid #dddddd;
+    padding: 0.75rem;
+}
+
+.simple-demo strong {
+    font-size: 1.25rem;
+}
+
+.simple-demo p {
+    margin: 0;
+}
+
+.demo-light {
+    background: #fbfcf8;
+    color: #194435;
+}
+
+.demo-dark {
+    background: #194435;
+    color: #ffffff;
+}
+
+.simple-wireframe {
+    max-width: 360px;
+}
+
+.simple-wireframe div {
+    background: #f3f5f2;
+    border: 1px solid #dddddd;
+    margin-bottom: 0.35rem;
+    padding: 0.4rem 0.6rem;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #9a5c00;
+    outline-offset: 3px;
+}
